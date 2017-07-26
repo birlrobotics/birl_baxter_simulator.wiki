@@ -32,8 +32,9 @@ This package depends on baxter_common and baxter_simulator. So you must finish i
 
   Please follow the installation of **baxter_sdk** and **baxter_simulator** on the Rethink Robotics official website.  
 
-  (You can check it after installation to find if you installed properly by a simple command:)
-    ```bash
+  (You can check it after installation to find if you installed properly by a simple command):
+    
+    ````
     roslaunch baxter_gazebo baxter_world.launch 
     ```
  
