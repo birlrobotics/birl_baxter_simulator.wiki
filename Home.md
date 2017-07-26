@@ -1,24 +1,21 @@
 # birl_baxter_simulator
 
 # Purpose
-This package is used for applying Baxter from rethink robotics inc in experiments of our lab, [BIRL](https://github.com/birlrobotics/birl_baxter/wiki).
-It is an the extension from [baxter_simulator](https://github.com/RethinkRobotics/baxter_simulator), a package from the baxter sdk.
+
+This package is application in simulator for Baxter from rethink robotics company. 
+
+It depends on the gazebo environment of [baxter_simulator](https://github.com/RethinkRobotics/baxter_simulator).
 
 # New Features
 
 ![baxter](https://github.com/birlrobotics/birl_baxter_common/blob/master/media/full.png)
 
-The environment for BIRL experiments includes as follows:
-  1.  Asus xtion camera sensor and camera frame
-  2.  Table
-  3.  WACOH force torque sensor and its design
-  4.  A in house designed plastic camera gripper holder used for a camera snap assembly task
-  5.  A few other object models for the tasks
+New features for baxter simulation environment compared to the default one:
 
-A number of tasks that we currently offer:
- 1. A pick and place box.
- 2. A one-arm box assembly
- 3. A one-arm snap assembly using a plastic camera mold with male and female parts. 
+  -  Asus xtion camera sensor and camera frame
+  -  Experimental table
+  -  WACOH force torque sensor and its design
+  -  A in house designed plastic camera gripper holder used for a camera snap assembly task
 
 For more details, you can click: [New Feature documentation](https://github.com/birlrobotics/birl_baxter_common/wiki/New-Features-documentation)
 
