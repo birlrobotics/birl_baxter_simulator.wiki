@@ -9,9 +9,10 @@
 ![baxter](https://github.com/birlrobotics/birl_baxter_common/blob/master/media/full.png)
 
    It is using smach framework,so you can visualize the graph of smach by type:
-    ```bash
-    rosrun smach_viewer smach_viewer 
-    ```
+   
+```bash
+rosrun smach_viewer smach_viewer 
+```
 
    if u haven't install smach yet, you can get it by:
 
