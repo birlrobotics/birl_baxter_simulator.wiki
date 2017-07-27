@@ -3,8 +3,8 @@
 
 - Open the simulation environment for baxter Pick and Place task.
 
-   ```
-   roslaunch birl_baxter_description pick_n_place_box_gazebo.launch
+   ```bash
+   roslaunch birl_baxter_description pick_n_place_box_gazebo.launchsdfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
    ```
 ![baxter](https://github.com/birlrobotics/birl_baxter_common/blob/master/media/full.png)
 
