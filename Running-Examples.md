@@ -21,8 +21,7 @@ rosrun smach_viewer smach_viewer
 sudo apt-get install ros-indigo-smach*
 ```
 
-
-  **1. Pick and Place task using _move_to_angles_ function in Baxter API **
+  **1. Pick and Place task using _move_to_angles_ function in Baxter API**
 ```bash
 rosrun birl_sim_examples pick_nce_srv_server.py 
 rosrun birl_sim_examples pick_n_place_srv_client_smach.py
@@ -36,7 +35,14 @@ rosrun birl_sim_examples pick_n_place_srv_client_random_smach.py
   **3. Pick and Place task using _action lib_ provided by _baxter sdk_**
 ```bash
 rosrun baxter_interface joint_trajectory_action_server.py
- rosrun birl_sim_examples pick_n_place_joint_trajectory_smach.py 
+rosrun birl_sim_examples pick_n_place_joint_trajectory_smach.py 
+```
+
+  **4. Pick and Place for HMM analysis project**
+```bash
+rosrun baxter_interface joint_trajectory_action_server.py
+rosrun birl_sim_examples pick_n_place_with_4_states_using_joint_trajectory_server_and_smach_with_recovery.py 
+
 ```
 
 
