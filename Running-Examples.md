@@ -28,11 +28,19 @@ rosrun birl_sim_examples pick_nce_srv_server.py
 rosrun birl_sim_examples pick_n_place_srv_client_smach.py
 ```
 
-2.Random Pose of Pick and Place task using _move_to_angles_ function in Baxter API
+1.Random Pose of Pick and Place task using _move_to_angles_ function in Baxter API
 ```bash
 rosrun birl_sim_examples pick_nce_srv_server.py 
 rosrun birl_sim_examples pick_n_place_srv_client_random_smach.py
 ```
+1.Pick and Place task using _action lib_ provided by _baxter skd_
+```bash
+rosrun baxter_interface joint_trajectory_action_server.py
+ rosrun birl_sim_examples pick_n_place_joint_trajectory_smach.py 
+```
+
+
+
 
 
 
