@@ -15,7 +15,7 @@
 
    if u haven't install smach yet, you can get it by:
 
-```bash
+```
 sudo apt-get install ros-indigo-smach*
 ```
 
