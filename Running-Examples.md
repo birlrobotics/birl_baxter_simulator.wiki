@@ -45,6 +45,8 @@ rosrun birl_sim_examples pick_n_place_with_4_states_using_joint_trajectory_serve
 
 ```
 
+   This is the scripts related to the Pick and Place with HMM anomaly detection, you can find more info: [HMM](https://github.com/birlrobotics/HMM)
+
 
 
 
