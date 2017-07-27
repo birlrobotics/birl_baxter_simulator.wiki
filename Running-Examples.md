@@ -12,7 +12,8 @@
     ````
     rosrun smach_viewer smach_viewer
     ````
-  *if u haven't install smach yet, you can get it by:
+
+   if u haven't install smach yet, you can get it by:
     ````
     sudo apt-get install ros-indigo-smach*
     ````
