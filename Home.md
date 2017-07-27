@@ -29,23 +29,6 @@ visit [Installation](https://github.com/birlrobotics/birl_baxter_simulator/wiki/
 # Running Examples
 visit [Running Examples](https://github.com/birlrobotics/birl_baxter_simulator/wiki/Running-Examples)
 
-# Learn More
-If you want to look into the raw files, you can find the files blow:
-
-Environment raw **launch** files, you can find the launches files here:
-````
-roscd birl_baxter_description/launch
-````
-
-Manipulation **examples** file, you can find here:
-````
-roscd birl_sim_examples/scripts
-````
-
-**URDF** file, you can find here
-````
-roscd birl_baxter_description/urdf
-````
 
 # Mechanical Design Source
 To access the repo with the hardware design of the FT sensor, grippers, and objects, see: [birl_baxter_hands](https://github.com/birlrobotics/birl_baxter_hands)
