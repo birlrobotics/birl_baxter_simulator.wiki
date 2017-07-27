@@ -14,16 +14,16 @@
     ```
 
    if u haven't install smach yet, you can get it by:
-    ```bash
-    sudo apt-get install ros-indigo-smach*
-    ```
+```bash
+sudo apt-get install ros-indigo-smach*
+```
 
 
-1.Pick and Place task using _move_to_angles_ function in Baxter API
-    ```bash
-    rosrun birl_sim_examples pick_nce_srv_server.py 
-    rosrun birl_sim_examples pick_n_place_srv_client_smach.py
-    ```
+1.Pick and Place task using _move_to_angles_ function in Baxter API 
+```bash
+rosrun birl_sim_examples pick_nce_srv_server.py 
+rosrun birl_sim_examples pick_n_place_srv_client_smach.py
+```
 
 2.Random Pose of Pick and Place task using _move_to_angles_ function in Baxter API
     ```bash
