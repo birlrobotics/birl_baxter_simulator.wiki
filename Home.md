@@ -23,6 +23,11 @@ For more details, you can click: [New Feature documentation](https://github.com/
 
 This package depends on baxter_common and baxter_simulator. So you must finish installation of [baxter_sdk](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup) and [baxter_simulator](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation).
 
+# Installation
+visit [Installation](https://github.com/birlrobotics/birl_baxter_simulator/wiki/Installation)
+
+# Running Examples
+visit [Running Examples](https://github.com/birlrobotics/birl_baxter_simulator/wiki/Running-Examples)
 
 # Learn More
 If you want to look into the raw files, you can find the files blow:
