@@ -13,6 +13,7 @@
 ```bash
 rosrun smach_viewer smach_viewer 
 ```
+![smach](https://github.com/birlrobotics/birl_baxter_common/blob/master/media/smach_viewer.png)
 
    if u haven't install smach yet, you can get it by:
 
